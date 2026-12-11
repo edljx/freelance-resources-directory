@@ -200,6 +200,13 @@ A comprehensive directory of **platforms, tools, and resources** for freelancers
 - **License:** GPL v3
 - **Cost:** FREE (self-hosted)
 
+#### Doc Tool Shed
+- Prepare an itemized client invoice and preview it in the browser.
+- Download a PDF for the client and an editable Word copy without registering.
+- **Platforms:** 🌐 Web
+- **Website:** https://doctoolshed.com/invoice/
+- **Cost:** Free
+
 ### Freemium Options
 
 #### Wave ⭐
